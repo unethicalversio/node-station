@@ -63,7 +63,7 @@
             const msg = document.createElement('div'); msg.className = 'bubble'; msg.innerText = "EXPANDING VECTORS...";
             document.getElementById('chat').appendChild(msg);
             try {
-                const r = await fetch('/api/generate_tags', {
+                const r = await fetch('https://johnkawjio.fxspiral.workers.dev', {
                     method:'POST', headers:{'Content-Type':'application/json'}, 
                     body:JSON.stringify({query:val, flavors: flavors})
                 });
